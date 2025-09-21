@@ -1,0 +1,14 @@
+C:\Users\Felipe\Desktop\AluraCSharp\PrimeiraAplicacao\ExerciciosDePraticaPrimeiraAplicacao\bin\Debug\net8.0\ExerciciosDePraticaPrimeiraAplicacao.exe
+C:\Users\Felipe\Desktop\AluraCSharp\PrimeiraAplicacao\ExerciciosDePraticaPrimeiraAplicacao\bin\Debug\net8.0\ExerciciosDePraticaPrimeiraAplicacao.deps.json
+C:\Users\Felipe\Desktop\AluraCSharp\PrimeiraAplicacao\ExerciciosDePraticaPrimeiraAplicacao\bin\Debug\net8.0\ExerciciosDePraticaPrimeiraAplicacao.runtimeconfig.json
+C:\Users\Felipe\Desktop\AluraCSharp\PrimeiraAplicacao\ExerciciosDePraticaPrimeiraAplicacao\bin\Debug\net8.0\ExerciciosDePraticaPrimeiraAplicacao.dll
+C:\Users\Felipe\Desktop\AluraCSharp\PrimeiraAplicacao\ExerciciosDePraticaPrimeiraAplicacao\bin\Debug\net8.0\ExerciciosDePraticaPrimeiraAplicacao.pdb
+C:\Users\Felipe\Desktop\AluraCSharp\PrimeiraAplicacao\ExerciciosDePraticaPrimeiraAplicacao\obj\Debug\net8.0\ExerciciosDePraticaPrimeiraAplicacao.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Felipe\Desktop\AluraCSharp\PrimeiraAplicacao\ExerciciosDePraticaPrimeiraAplicacao\obj\Debug\net8.0\ExerciciosDePraticaPrimeiraAplicacao.AssemblyInfoInputs.cache
+C:\Users\Felipe\Desktop\AluraCSharp\PrimeiraAplicacao\ExerciciosDePraticaPrimeiraAplicacao\obj\Debug\net8.0\ExerciciosDePraticaPrimeiraAplicacao.AssemblyInfo.cs
+C:\Users\Felipe\Desktop\AluraCSharp\PrimeiraAplicacao\ExerciciosDePraticaPrimeiraAplicacao\obj\Debug\net8.0\ExerciciosDePraticaPrimeiraAplicacao.csproj.CoreCompileInputs.cache
+C:\Users\Felipe\Desktop\AluraCSharp\PrimeiraAplicacao\ExerciciosDePraticaPrimeiraAplicacao\obj\Debug\net8.0\ExerciciosDePraticaPrimeiraAplicacao.dll
+C:\Users\Felipe\Desktop\AluraCSharp\PrimeiraAplicacao\ExerciciosDePraticaPrimeiraAplicacao\obj\Debug\net8.0\refint\ExerciciosDePraticaPrimeiraAplicacao.dll
+C:\Users\Felipe\Desktop\AluraCSharp\PrimeiraAplicacao\ExerciciosDePraticaPrimeiraAplicacao\obj\Debug\net8.0\ExerciciosDePraticaPrimeiraAplicacao.pdb
+C:\Users\Felipe\Desktop\AluraCSharp\PrimeiraAplicacao\ExerciciosDePraticaPrimeiraAplicacao\obj\Debug\net8.0\ExerciciosDePraticaPrimeiraAplicacao.genruntimeconfig.cache
+C:\Users\Felipe\Desktop\AluraCSharp\PrimeiraAplicacao\ExerciciosDePraticaPrimeiraAplicacao\obj\Debug\net8.0\ref\ExerciciosDePraticaPrimeiraAplicacao.dll

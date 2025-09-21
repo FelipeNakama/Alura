@@ -1,0 +1,14 @@
+C:\Users\Felipe\Desktop\AluraCSharp\PrimeiraAplicacao\PrimeiraAplicacao\bin\Debug\net8.0\PrimeiraAplicacao.exe
+C:\Users\Felipe\Desktop\AluraCSharp\PrimeiraAplicacao\PrimeiraAplicacao\bin\Debug\net8.0\PrimeiraAplicacao.deps.json
+C:\Users\Felipe\Desktop\AluraCSharp\PrimeiraAplicacao\PrimeiraAplicacao\bin\Debug\net8.0\PrimeiraAplicacao.runtimeconfig.json
+C:\Users\Felipe\Desktop\AluraCSharp\PrimeiraAplicacao\PrimeiraAplicacao\bin\Debug\net8.0\PrimeiraAplicacao.dll
+C:\Users\Felipe\Desktop\AluraCSharp\PrimeiraAplicacao\PrimeiraAplicacao\bin\Debug\net8.0\PrimeiraAplicacao.pdb
+C:\Users\Felipe\Desktop\AluraCSharp\PrimeiraAplicacao\PrimeiraAplicacao\obj\Debug\net8.0\PrimeiraAplicacao.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Felipe\Desktop\AluraCSharp\PrimeiraAplicacao\PrimeiraAplicacao\obj\Debug\net8.0\PrimeiraAplicacao.AssemblyInfoInputs.cache
+C:\Users\Felipe\Desktop\AluraCSharp\PrimeiraAplicacao\PrimeiraAplicacao\obj\Debug\net8.0\PrimeiraAplicacao.AssemblyInfo.cs
+C:\Users\Felipe\Desktop\AluraCSharp\PrimeiraAplicacao\PrimeiraAplicacao\obj\Debug\net8.0\PrimeiraAplicacao.csproj.CoreCompileInputs.cache
+C:\Users\Felipe\Desktop\AluraCSharp\PrimeiraAplicacao\PrimeiraAplicacao\obj\Debug\net8.0\PrimeiraAplicacao.dll
+C:\Users\Felipe\Desktop\AluraCSharp\PrimeiraAplicacao\PrimeiraAplicacao\obj\Debug\net8.0\refint\PrimeiraAplicacao.dll
+C:\Users\Felipe\Desktop\AluraCSharp\PrimeiraAplicacao\PrimeiraAplicacao\obj\Debug\net8.0\PrimeiraAplicacao.pdb
+C:\Users\Felipe\Desktop\AluraCSharp\PrimeiraAplicacao\PrimeiraAplicacao\obj\Debug\net8.0\PrimeiraAplicacao.genruntimeconfig.cache
+C:\Users\Felipe\Desktop\AluraCSharp\PrimeiraAplicacao\PrimeiraAplicacao\obj\Debug\net8.0\ref\PrimeiraAplicacao.dll
